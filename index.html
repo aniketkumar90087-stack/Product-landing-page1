@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sony WH-1000XM6 | Beyond Quiet</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="hp" viewBox="0 0 400 400">
+    <path d="M78 250V190a122 122 0 0 1 244 0v60" fill="none" stroke="currentColor" stroke-width="24" stroke-linecap="round"/>
+    <rect x="44" y="212" width="92" height="150" rx="46" fill="currentColor" stroke="rgba(255,255,255,.22)" stroke-width="2"/>
+    <rect x="264" y="212" width="92" height="150" rx="46" fill="currentColor" stroke="rgba(255,255,255,.22)" stroke-width="2"/>
+    <ellipse cx="124" cy="287" rx="14" ry="58" fill="rgba(255,255,255,.14)"/>
+    <ellipse cx="276" cy="287" rx="14" ry="58" fill="rgba(255,255,255,.14)"/>
+  </symbol>
+</svg>
+
+<header class="navbar" id="navbar">
+  <a href="#home" class="logo">SONY</a>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="nav">
+    <a href="#features">Features</a>
+    <a href="#noise">Noise control</a>
+    <a href="#colours">Colours</a>
+    <a href="#specifications">Specs</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="icon-btn" id="themeBtn" aria-label="Switch theme">◐</button>
+    <a href="#buy" class="nav-button">Cart <b id="cartCount">0</b></a>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="small-heading">1000X Series</p>
+    <h1>Beyond quiet.<br>Transcendent sound.</h1>
+    <p class="hero-description">Advanced noise cancellation, detailed sound and all-day comfort. Pick a finish below and watch the page change with it.</p>
+    <div class="hero-meta"><h2 class="price">₹39,990</h2><span>Free delivery · 1 year warranty</span></div>
+    <div class="hero-buttons">
+      <a href="#buy" class="primary-button">Buy now</a>
+      <a href="#noise" class="secondary-button">Try noise cancelling</a>
+    </div>
+    <div class="mini-swatches" id="miniSwatches" aria-label="Quick colour picker"></div>
+  </div>
+  <div class="hero-image">
+    <div class="stage"><svg class="product floaty" viewBox="0 0 400 400" role="img" aria-label="Wireless headphones"><use href="#hp"/></svg></div>
+  </div>
+</section>
+
+<section class="overview">
+  <div class="overview-item"><h3>Pure sound</h3><p>Rich, detailed audio built for an immersive listening experience.</p></div>
+  <div class="overview-item"><h3>Noise cancelling</h3><p>Fade out distractions and focus on what you want to hear.</p></div>
+  <div class="overview-item"><h3>Premium comfort</h3><p>Soft ear cushions made for hours of listening.</p></div>
+</section>
+
+<section class="features-section" id="features">
+  <div class="section-heading"><h2>Everything you need.<br>Nothing you don't.</h2></div>
+  <div class="feature-container">
+    <div class="feature-card"><div class="feature-icon">♫</div><h3>Premium sound</h3><p>Detailed, balanced sound for every genre.</p></div>
+    <div class="feature-card"><div class="feature-icon">◉</div><h3>Noise cancellation</h3><p>A quieter world on trains, flights and in the office.</p></div>
+    <div class="feature-card"><div class="feature-icon">⌁</div><h3>Clear calls</h3><p>Advanced microphones keep your voice crisp.</p></div>
+    <div class="feature-card"><div class="feature-icon">↗</div><h3>Easy connectivity</h3><p>Pair fast and switch between two devices.</p></div>
+  </div>
+</section>
+
+<section class="highlights">
+  <div class="highlight-text">
+    <p class="small-heading">Engineered for comfort</p>
+    <h2>Designed to disappear.</h2>
+    <p>From soft cushioning to a foldable design, every detail is made for everyday use. Carry them anywhere.</p>
+    <a href="#specifications" class="text-link">See the specs →</a>
+  </div>
+  <div class="highlight-image panel"><svg class="product tilt" viewBox="0 0 400 400" aria-hidden="true"><use href="#hp"/></svg></div>
+</section>
+
+<section class="sound-section">
+  <div class="sound-image"><div class="eq" id="eq" aria-hidden="true"></div></div>
+  <div class="sound-content">
+    <p class="small-heading">Your music. Nothing else.</p>
+    <h2>Find your own sound.</h2>
+    <p>Get closer to every beat, every instrument and every detail.</p>
+    <div class="sound-statistics">
+      <div><h3><span class="count" data-to="360">0</span>°</h3><p>Immersive audio</p></div>
+      <div><h3><span class="count" data-to="30">0</span> hrs</h3><p>Battery life</p></div>
+      <div><h3><span class="count" data-to="3">0</span> min</h3><p>Quick charge for hours</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="controls-section" id="noise">
+  <div class="controls-content">
+    <p class="small-heading">Try it yourself</p>
+    <h2>Your world.<br>Your volume.</h2>
+    <p>Switch modes to see how much of the outside world gets through.</p>
+    <div class="modes" id="modes" role="tablist">
+      <button class="mode active" data-level="0.07" data-text="Noise cancelling is on. Almost everything outside fades away.">Noise cancelling</button>
+      <button class="mode" data-level="0.5" data-text="Ambient sound lets voices and announcements through.">Ambient</button>
+      <button class="mode" data-level="1" data-text="Off. You hear everything around you.">Off</button>
+    </div>
+    <p class="mode-text" id="modeText" aria-live="polite">Noise cancelling is on. Almost everything outside fades away.</p>
+  </div>
+  <div class="controls-image panel"><p class="meter-label">Outside noise</p><div class="eq noise" id="noiseEq" aria-hidden="true"></div></div>
+</section>
+
+<section class="colour-section" id="colours">
+  <div class="section-heading"><h2>Choose your colour.</h2><p>Select a finish that matches your style.</p></div>
+  <div class="colour-container" id="colourBox"></div>
+  <p class="selected-colour">Selected colour: <span id="colourName">Black</span></p>
+  <h2 class="colour-price">₹39,990</h2>
+  <p class="colour-description">Premium wireless noise cancelling headphones.</p>
+</section>
+
+<section class="specifications" id="specifications">
+  <div class="section-heading"><h2>Specifications.</h2></div>
+  <div class="spec-container">
+    <div class="spec-row"><span>Product name</span><span>WH-1000XM6</span></div>
+    <div class="spec-row"><span>Headphone type</span><span>Wireless over-ear</span></div>
+    <div class="spec-row"><span>Noise cancellation</span><span>Yes</span></div>
+    <div class="spec-row"><span>Bluetooth</span><span>Wireless connectivity</span></div>
+    <div class="spec-row"><span>Microphone</span><span>Built-in</span></div>
+    <div class="spec-row"><span>Multipoint connection</span><span>Yes</span></div>
+    <div class="spec-row"><span>Weight</span><span>Approx. 254 g</span></div>
+    <div class="spec-row"><span>Colours</span><span>6 options</span></div>
+  </div>
+</section>
+
+<section class="buy-section" id="buy">
+  <div class="buy-image panel dark"><svg class="product floaty" viewBox="0 0 400 400" aria-hidden="true"><use href="#hp"/></svg></div>
+  <div class="buy-content">
+    <p class="small-heading">Your next listening experience</p>
+    <h2>Make every moment sound better.</h2>
+    <p>Premium sound, comfort and technology.</p>
+    <div class="qty">
+      <button id="minus" aria-label="Decrease quantity">−</button><span id="qty">1</span><button id="plus" aria-label="Increase quantity">+</button>
+      <h3 id="total">₹39,990</h3>
+    </div>
+    <div class="hero-buttons">
+      <button class="primary-button" id="addCart">Add to cart</button>
+      <a href="https://www.sony.co.in/headphones/products/wh-1000xm6" target="_blank" rel="noopener" class="secondary-button">Official product page</a>
+    </div>
+  </div>
+</section>
+
+<section class="faq-section" id="faq">
+  <div class="section-heading"><h2>Frequently asked questions.</h2></div>
+  <div class="faq-container">
+    <details><summary>What is the Sony WH-1000XM6?</summary><p>A premium wireless over-ear headphone with noise cancellation and advanced audio features.</p></details>
+    <details><summary>Does it support wireless connectivity?</summary><p>Yes. It connects over Bluetooth and supports multipoint pairing.</p></details>
+    <details><summary>Can I choose different colours?</summary><p>Yes. Six finishes are available. Try them in the colour section.</p></details>
+    <details><summary>Can I use it for calls?</summary><p>Yes. Built-in microphone technology keeps voice calls clear.</p></details>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="footer-logo">SONY</div>
+  <p>Beyond quiet. Transcendent sound.</p>
+  <div class="footer-links"><a href="#home">Home</a><a href="#features">Features</a><a href="#colours">Colours</a><a href="#buy">Buy</a></div>
+  <p class="copyright">Student Project | HTML, CSS &amp; JavaScript</p>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
